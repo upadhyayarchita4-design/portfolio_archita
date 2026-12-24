@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Archita Upadhyay · Portfolio experiments</title>
+<link rel="stylesheet" href="base.css">
+<style>
+body{padding:4vw;background:#f6f6f2;color:#202124}header,main{display:flex;justify-content:space-between;gap:4vw}header{border-bottom:1px solid;padding-bottom:22px;align-items:center}h1{font-size:clamp(22px,3vw,52px);letter-spacing:-.06em}main{margin-top:6vw;align-items:center}nav{width:35%}button{display:block;width:100%;padding:20px 6px;border-bottom:1px solid #aaa;text-align:left;letter-spacing:-.04em;font-size:2vw}button[aria-pressed=true]{background:#cbff59}small{font:14px monospace;margin-right:1vw}a{width:61%;text-decoration:none;font-weight:bold}img{width:100%;box-shadow:0 8px 24px #14142122;margin-bottom:24px}p{margin-top:12px;font-weight:400;line-height:1.5}
+@media(max-width:740px){main{flex-direction:column}nav,a{width:100%}button{font-size:20px;padding:12px}header{font-size:13px}}
+</style><header><h1>Archita Upadhyay</h1>UI/UX portfolio · V2</header><main><nav aria-label="Choose a preview"></nav><a aria-live="polite"></a></main>
+<script>
+const nav=document.querySelector('nav'),link=document.querySelector('main a')
+;[['Archita.OS','archita-os','Open folders and arrange project windows on a personal desktop.'],['Inside My Mind','scrapbook','Move the prints, change the sticker and scroll through project notes.'],['Infinite Canvas','infinite-canvas','Pan across the workspace or use the mini-map to focus on a project.'],['Design Arcade','design-arcade','Browse three levels and collect a diamond for each gallery you visit.'],['The Design Experience','cinematic','Scroll through three full-screen project sequences.']].forEach(([title,path,desc],i)=>{
+const b=document.createElement('button')
+b.innerHTML='<small>0'+(i+1)+'</small>'+title
+nav.append(b)
+b.onclick=()=>{
+for(const item of nav.children)item.setAttribute('aria-pressed',item===b)
+link.href=path+'/index.html'
+link.innerHTML='<img src="'+path+'.webp" alt="'+title+' desktop preview">Open '+title+' ↗<p>'+desc+'</p>'
+}
+})
+nav.firstChild.click()
+</script></html>

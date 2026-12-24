@@ -1,0 +1,296 @@
+﻿#panorama,#pinned,#zones,footer #roomHome,.room #desktop,.room #work,.room nav,.room #cv,.room header>span,.room #boot{display:none}
+#home,#trayTheme,footer #start{display:flex;align-items:center;gap:6px}
+#home svg,#trayTheme svg,footer #start svg,footer #roomHome svg,#pinned svg{width:1.13em;height:1.13em;flex:none}
+#home{margin-right:auto}
+body:not(.room) #home{font-size:12px}
+body:not(.room) #start svg{display:none}
+.room{
+ --ink:#302844;--paper:#faf4ff;--lime:#c4b5fd;--pink:#f5c2d9;--glass:#302143de;
+ font:600 15px 'Segoe UI',Arial,sans-serif;
+ grid-template-rows:clamp(44px,5.8vh,60px) minmax(0,1fr) clamp(52px,6.6vh,68px);
+ background:#302844;
+}
+.room header,.room footer{color:#fff6ff;background:linear-gradient(110deg,#392545,#5c396b,#35264f);border-color:#dbbcf366;border-width:1px;padding:0 1.55%;gap:10px}
+.room header strong{color:#fff5ff;letter-spacing:-.6px;font-size:clamp(19px,1.7vw,27px)}
+.room header strong:before{color:#e3b9ff}
+.room #home{background:#b77fd666;border:1px solid #eebaff66;padding:4px 9px;border-radius:6px;font-size:0}
+.room #home:before{content:"✦  Archita's Room";font-size:14px}
+.room #home>*{display:none}
+.room #trayTheme{display:flex}
+.room footer button{border:1px solid transparent;background:transparent;color:white;height:38px;padding:6px 9px;border-radius:6px}
+.room footer #start,.room footer #roomHome{display:flex;gap:7px;background:#dfc0fa;color:#30213e}
+.room footer #roomHome{background:#efceff28;color:#fff;border-color:#ffe1ff44}
+.room footer #clock{color:white;box-shadow:none}
+.room #pinned{display:flex;gap:3px}
+.room #pinned button{gap:7px;font-size:clamp(12px,1vw,16px)}
+.room #pinned svg{color:#e4ceff;width:19px;height:19px}
+.room #pinned button:nth-child(3n) svg{color:#ffc2e2}
+.room footer button:hover,.room header button:hover{background:#ffffff24;color:white;text-decoration:none}
+.room #tasks{border-left:1px solid #fff4;gap:3px}
+.room #tasks button{border-color:#fff4;background:#fff1;color:inherit}
+.room footer:has(#tasks button) #pinned span{display:none}
+.room #tasks button.current{background:#ddc4ff;color:#302844}
+.room #panorama{display:block;position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+#studio{position:relative;min-width:100%;height:100%;aspect-ratio:1.77;container-type:size;overflow:hidden;isolation:isolate;background:#4c315b}
+#studio>*{position:absolute}
+.lampLight{inset:0;background:radial-gradient(ellipse 10% 22% at 37% 45%,#fff2c936,transparent),radial-gradient(ellipse 14% 20% at 79% 27%,#ffddf522,transparent);animation:glimmer 5s alternate infinite;pointer-events:none}
+[data-day] .lampLight{display:none}
+@keyframes glimmer{to{opacity:.55}}
+#studio .object{user-select:none;touch-action:manipulation;border-radius:9px;display:grid;place-items:center;cursor:pointer;transition:filter .2s,box-shadow .2s}
+.room :focus-visible{outline:3px solid #dbadff;outline-offset:2px}
+.room #studio button:focus-visible{outline:3px solid #fff;box-shadow:0 0 15px #ffaaff}
+#studio .object:hover,#studio .object:focus-visible{filter:drop-shadow(0 0 7px #e9d5ff);box-shadow:inset 0 0 14px #f6d8ff77;text-decoration:none;z-index:3}
+#roomContact{rotate:-7deg}
+#roomContact>svg{height:100%;width:100%;color:#f9ddfa;fill:#e8bee1;stroke:#886594;stroke-width:1px;filter:drop-shadow(0 5px 5px #19092588)}
+#monitor.object{overflow:hidden;border-radius:0}
+#monitor span{position:absolute;bottom:10%;font:700 clamp(10px,.91cqw,17px) 'Segoe UI',sans-serif;padding:.35em .82em;background:#e9d5ff;color:#301b48;border-radius:5px;box-shadow:0 0 9px #c58eff}
+#monitor:hover span{background:white}
+#studio .polaroid{padding:.38cqw .38cqw 1.1cqw;background:#fff0ec;border-radius:1px;rotate:-8deg;box-shadow:2px 5px 7px #150a2299;transition:scale .2s,rotate .2s}
+.polaroid img{position:absolute;top:5%;width:88%;height:79%;object-fit:cover;object-position:center}
+#photo0 img{object-position:center 30%}
+#studio #photo1,#studio #photo3{rotate:9deg}
+#studio #photo2{rotate:4deg}
+.polaroid:after,.wallList:before{content:'';position:absolute;width:35%;height:12%;background:#f6d8c889;top:-6%;left:33%;rotate:-8deg}
+#studio .polaroid:hover{scale:1.15;rotate:0deg}
+.wallList{background:linear-gradient(130deg,#ffe6db,#eeb3cf);font:600 clamp(11px,1.02cqw,21px)/1.2 'Segoe Print','Comic Sans MS',cursive;color:#352139;box-shadow:1px 4px 9px #170f22a6;rotate:3deg;left:20.3%;top:14%;width:9.6%;padding:.7cqw .5cqw;white-space:nowrap}
+.wallList button{border-bottom:1px solid #97617d;padding-bottom:.18em}
+.wallList .interests{gap:0;margin-top:.25em}
+.wallList .interests label{height:2.25cqh;gap:.4em}
+.wallList input{width:1.03cqw;height:1.03cqw;accent-color:#684569;margin:0}
+.wallList .interests svg,.wallList output:empty{display:none}
+.wallList output:not(:empty){position:absolute;top:100%;background:#382341;color:white;white-space:normal;padding:4px 7px;left:0;font-size:12px;border-radius:5px}
+#roomClock{background:#25162de6;color:#e9d5ff;display:flex!important;align-items:center;justify-content:center;font:700 1.55cqw Consolas,monospace;border:1px solid #e9c3f377;text-shadow:0 0 9px #ffb5ef}
+#roomClock span{animation:flashColon 1s steps(2) infinite}
+@keyframes flashColon{50%{opacity:.25}}
+#ball{border-radius:100%!important}
+#ball svg{position:absolute;width:min(100%,6.59cqh);height:auto;aspect-ratio:1;overflow:visible;bottom:0}
+#ball:before{content:"";position:absolute;min-width:44px;min-height:44px;inset:50% auto auto 50%;translate:-50% -50%}
+.reaction{position:absolute;bottom:100%;color:white;background:#382248ee;padding:.3em .8em;border-radius:20px;font:700 17px 'Segoe Print',cursive;animation:helloCat 1.65s both;pointer-events:none}
+.reaction:empty{display:none}
+@keyframes helloCat{to{opacity:0;translate:0 -48px}}
+.outside{overflow:hidden;inset:5% 37% 51% 31.5%;pointer-events:none}
+.outside i,.outside em,.outside b,.motes i,.steam i{position:absolute;background:#fff;pointer-events:none}
+.outside i{height:5%;width:1px;rotate:9deg;opacity:.39;animation:fall var(--d) linear infinite}
+.outside b{width:3px;height:3px;border-radius:50%;box-shadow:0 0 6px #fff;animation:shine 2.1s infinite alternate}
+.outside em{width:2px;height:10px;opacity:.48;border-radius:80%;animation:fall 8s infinite}
+@keyframes fall{from{top:-10%}to{top:110%;translate:-2cqw}}
+.cloudbank,.motes{display:none}
+[data-day] .outside>*:not(.cloudbank){display:none}
+[data-day] .cloudbank{display:block;position:absolute;background:radial-gradient(ellipse,#fff9,transparent 68%);width:35%;height:20%;top:14%;animation:driftCloud 22s alternate infinite linear}
+@keyframes driftCloud{to{translate:160% 10%}}
+[data-day] .motes{display:block;inset:0;pointer-events:none}
+.motes i{width:3px;height:3px;border-radius:100%;animation:dust 7s infinite}
+@keyframes dust{0%,100%{opacity:0}55%{opacity:.8}100%{translate:40px -70px}}
+.steam{top:58%;left:35.6%;pointer-events:none}
+.steam i{width:6px;height:18px;border-radius:50%;filter:blur(4px);animation:curlSteam 3s infinite}
+.steam i+i{animation-delay:-1.5s}
+@keyframes curlSteam{0%{opacity:0}25%{opacity:.6;translate:-6px -20px}100%{opacity:0;translate:14px -68px;scale:2}}
+
+.room section,.room #launcher,.room #mixer{border:2px solid #886aa4;border-radius:15px;box-shadow:0 14px 45px #1e0f388c,0 0 0 1px #fef3ff88;background:#fcf7ff}
+.room section .bar,.room .tools{background:linear-gradient(110deg,#c4b5fd,#ecd5ff,#f5c2d9);border:0;color:#302844}
+.room .bar button,.room .tools button,.room article:not(.viewer,.study,.documentApp) button,.room .pane a,.room #mixer button{border:1px solid #84659e;border-radius:7px;background:#e9d5ff;color:#302844;box-shadow:0 2px #82609d55}
+.room .bar button:last-child{background:#f3aaca}
+.room section button:hover,.room #mixer button:hover{background:#d5b5ff}
+.room .bar b{font:600 15px 'Segoe UI',sans-serif}
+.room .bar b svg{width:27px}
+.room label{cursor:pointer}
+.room #boot{display:none}
+.room .pane h1,.room .pane h2{font-family:'Segoe UI',sans-serif}
+.room .roomFrame{rotate:-3deg;border:5px solid white;box-shadow:0 5px 14px #30284440}
+.room .roomFrame img{object-position:center 30%}
+.room #launcher input{border:1px solid #967eae;border-radius:8px}
+.room .choices button:first-child{background:#f8ebff}
+.room section .pane .volumes{display:flex;gap:14px;flex-wrap:wrap}
+section .pane .volumes .jacket{display:flex;flex-direction:column;align-items:center;justify-content:space-around;width:clamp(120px,42%,185px);aspect-ratio:.72;background:linear-gradient(90deg,#37183e,#892f5e 8%,#66254d);color:#fff3df;border:4px double #edcdac;box-shadow:4px 4px #dfcebc,6px 6px #2b1d36;padding:12px;font:italic clamp(16px,4cqw,24px)/1.15 Georgia;transition:translate .2s}
+section .pane .volumes .jacket:nth-child(even){background:linear-gradient(90deg,#221e3c,#4a5080 9%,#222650)}
+.jacket svg{width:26%}.jacket small{font:13px Georgia}
+.jacket[aria-pressed=true]{translate:0 -7px}
+.blurb{margin-top:24px}.blurb h3{margin:4px 0}
+.photoSet{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.photoSet img{width:100%;height:min(30vh,290px);object-fit:cover;object-position:center 40%}
+.photoSet button:nth-child(2n){rotate:2deg}
+.room #tour:not([hidden]){display:block}
+#tour{display:none;position:absolute;left:50%;bottom:4%;transform:translateX(-50%);width:min(478px,95%);font:15px/1.45 'Segoe UI',sans-serif;background:linear-gradient(110deg,#281937f7,#4f3464f5);color:#fff3ff;padding:16px 20px;border:1px solid #f8daffbf;border-radius:16px;box-shadow:0 6px 25px #1e112f77;animation:appear .45s both}
+#tour h2{font-size:22px}
+#tour p{margin:6px 0 12px}
+#tour div{display:flex;gap:7px;flex-wrap:wrap}
+#tour button{font-size:13px;padding:7px 10px;font-weight:600}
+#tour div button{background:#f4eaff1f;border:1px solid #dbc0e5;border-radius:7px}
+#tour div button:first-child{background:#e9d5ff;color:#302844}
+#tour #skip{float:right}
+.arriving{animation:fadeIn4 .55s}
+.arriving .lampLight{animation:fadeIn4 .5s .2s both}
+.arriving #monitor{animation:wake4 .52s .36s both}
+.arriving .floatTag{animation:fadeIn4 .45s .7s both}
+@keyframes wake4{from{opacity:0;scale:1 .03}}
+@keyframes fadeIn4{from{opacity:0}}
+@media(max-width:1050px){
+ .room #pinned span,.room #roomHome span,body:not(.room) #home span{display:none}
+ body:not(.room) #home{font-size:17px}
+ .room footer{gap:4px}
+ .room #tasks button{font-size:12px}
+}
+@media(max-width:760px){
+ .room header{gap:2px;padding:0 6px}
+ .room header strong{font-size:16px}
+ .room header #home{padding:3px 6px}
+ .room #home:before{font-size:11px}
+ .room #trayTheme svg,.room #roomHome span{display:none}
+ .room header button{padding:6px}
+ .room footer{padding:0 4px}
+ .room footer #start,.room footer #roomHome,.room #pinned button{padding:4px;font-size:12px}
+ .room footer #clock{font-size:10px;padding:2px}
+ .room #tasks button{padding:5px 7px}
+ .room footer:has(#tasks button) #pinned{display:none}
+ .room #pinned{overflow:auto;gap:1px}
+ .room footer #start svg{display:none}
+ .room footer #sound{padding:2px}
+ .room #pinned svg{width:17px}
+ .room #clock small{font-size:9px}
+ #tour{bottom:65px;font-size:14px;padding:12px}
+ #tour h2{font-size:19px}
+ #tour button{font-size:12px;padding:6px}
+ #tour div{gap:5px}
+}
+@media(max-aspect-ratio: 3/2){
+ .room #zones{display:flex;justify-content:center;position:absolute;bottom:8px;width:100%;pointer-events:none;gap:4px}
+ #zones button{pointer-events:auto;background:#302044ee;border:1px solid #ffe4ff95;color:white;font-size:13px;padding:9px;border-radius:7px}
+ #tour{bottom:62px}
+ #studio{width:max(100%,155cqh)}
+ #panorama{container-type:size}
+ #monitor span{font-size:max(12px,.94cqw)}
+ .wallList{font-size:1.04cqw}
+}
+@media(max-width:385px){
+ .room header strong:before,.room #home,.room #pinned button:nth-child(n+4){display:none}
+ .room header #welcome{margin-left:auto}
+ .room #trayTheme{display:block}
+ #tour button{font-size:11px}
+}
+@media(max-height:530px){
+ .room{grid-template-rows:35px 1fr 40px}
+ .room footer button{height:30px;padding:4px;font-size:12px}
+ .room header button,.room header #home:before{font-size:12px}
+ .room header strong{font-size:17px}
+ #tour{bottom:6px;left:1%;transform:none;width:36%;font-size:12px;padding:8px}
+ #tour h2{font-size:15px}#tour button{padding:3px;font-size:11px}
+ .wallList{font-size:1cqw}
+ #monitor span{font-size:10px;bottom:4%}
+}
+
+
+.room footer #roomHome,.room footer #sound,.room footer #clock{color:#fff6ff!important}
+.room footer #sound{background:#f5e1ff1f;border-color:#ffe9ff55}
+.room footer #sound svg{width:24px;height:22px}
+.room #pinned button svg,.room #roomHome svg{width:20px;height:20px;filter:drop-shadow(0 1px 1px #1c0e25)}
+.room #pinned button{color:white}
+.room #pinned button span,.room #roomHome span{display:inline}
+.room footer #tasks:empty{border:0;padding:0}
+.wallList{font-size:min(1cqw,1.92cqh)}
+#studio .wallList output:not(:empty){top:auto;bottom:100%}
+#studio #guitar i{position:absolute}
+#studio #monitor span{bottom:9%}
+#studio .wallList label{font-size:inherit}
+.room .bar b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#studio #roomMusic:hover{z-index:5}
+@media(max-width:1150px){
+ .room #pinned button span,.room footer #roomHome span{display:none}
+ .room footer #pinned button{padding:5px}
+}
+@media(max-width:700px){
+ .room #pinned button svg,.room #roomHome svg{width:17px;height:17px}
+ .room footer #pinned button{padding:3px}
+ #tour{bottom:58px}
+}
+@media(max-height:530px){
+ #studio .wallList{font-size:1.8cqh;padding:2px 4px}
+ .wallList .interests label{height:2.25cqh}
+}
+
+
+/* Compositing order inside the isolated studio */
+#studio .rig{position:absolute;inset:0;pointer-events:none}
+.rig canvas,.contact{position:absolute;max-width:none}
+.rig canvas:nth-of-type(2){opacity:0;transition:opacity 1s}
+[data-day] .rig canvas:nth-of-type(2){opacity:1}
+.rig.background{z-index:-6}.rig.floor{z-index:-5}.rig.furniture{z-index:-4}
+.rig.character{z-index:-3}.rig.foreground{z-index:-2}.rig.lighting,.lampLight,.outside,.motes{z-index:-1}
+.contact{background:radial-gradient(ellipse,#180723ad,transparent 71%)}
+.phones{transition:transform .55s cubic-bezier(.2,.72,.28,1)}
+#studio:has(#roomMusic:is(:hover,:focus-visible)) .phones{transform:rotate(-4deg) translateY(-3px)}
+#studio #arm:hover,#studio #drone:hover,#studio #guitar:hover,#studio #ball:hover{box-shadow:none;filter:none}
+.trailingLeaf{animation:leafWind 3s ease-in-out -1s infinite alternate-reverse}
+.vineTip{animation:leafWind 4s ease-in-out infinite alternate}
+@keyframes leafWind{to{transform:rotate(10deg)}}
+#studio #monitor{background:#151219;clip-path:polygon(0 0,100% 3%,100% 96%,0 100%)}
+#monitor .interface{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transform:perspective(90cqw) rotateY(17deg)}
+#studio #monitor span{bottom:4%;right:3%;font-size:clamp(10px,.75cqw,16px);opacity:.92}
+#monitor:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 20px #a99efa33;pointer-events:none}
+#studio #guitar i{position:absolute;top:22%;width:1px;height:71%;background:#ffe6dd;rotate:-8deg;transform-origin:top;opacity:0}
+#studio .outside{inset:5% 37.5% 66% 32%;clip-path:polygon(0 0,100% 6%,100% 100%,0 100%,0 62%,100% 72%,100% 67%,0 57%)}
+#studio .outside i{height:6%;opacity:.27;animation-name:rainGlass}
+@keyframes rainGlass{from{transform:translateY(-200%)}to{transform:translate(-1cqw,1800%)}}
+#studio .steam i{width:.33cqw;height:2cqh;animation-duration:3.8s}
+#studio.still *,body:not(.room) #studio *{animation-play-state:paused!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){#studio *{animation:none!important;transition:none!important}#studio .phones{transform:none!important}}
+
+
+
+
+.floatTag{
+ position:absolute;display:flex;align-items:center;justify-content:center;gap:4px;
+ font:600 clamp(12px,.85cqw,14px)/1.2 "Segoe UI",Arial,sans-serif;white-space:nowrap;
+ padding:4px 7px;color:#271936;background:rgba(235,221,255,.89);
+ border:1px solid #fff8;border-radius:6px;box-shadow:0 1px 3px #21152e38;
+ transition:background-color .18s,border-color .18s
+}
+.floatTag svg{width:15px;height:15px;flex:none}
+.floatTag:before{content:"";position:absolute;inset-inline:0;top:50%;height:44px;transform:translateY(-50%)}
+#studio .object:has(.floatTag):is(:hover,:focus-visible){filter:none;box-shadow:none}
+.object:is(:hover,:focus-visible) .floatTag{background:#f6edff;border-color:#fff}
+#roomMusic .floatTag{bottom:101%;left:5%}
+#roomAbout .floatTag{bottom:28%}
+@container (width < 1040px){
+ #roomAbout .floatTag{right:12%}
+ #memoLink .floatTag{left:6%}
+}
+@container (width < 780px){
+ #roomAbout .floatTag{right:28%}
+ #memoLink .floatTag{left:0}
+ #roomMusic .floatTag{left:30%}
+}
+@media(max-aspect-ratio:3/2){
+ #roomGames .floatTag{bottom:49%}
+}
+#roomResume .floatTag{bottom:101%}
+#roomGames .floatTag{left:103%;bottom:18%}
+#roomContact .floatTag{bottom:105%;rotate:7deg}
+#roomLibrary .floatTag{bottom:14%}
+#roomProjects .floatTag{bottom:0}
+#studio .spine{
+ border-radius:1px;padding:0;overflow:hidden;transform:skewY(1.6deg);
+ background:linear-gradient(90deg,#140a20a8,#fff1 21%,transparent 45%,#17092073),var(--book);
+ box-shadow:inset 0 1px #fee7b999,inset 0 -1px #2c122788,1px 1px 2px #190c25a3;
+ color:#ffedc5;transition:translate .25s,box-shadow .25s
+}
+#studio .spine svg{position:absolute;inset:0;width:100%;height:100%;fill:currentColor;pointer-events:none;font-weight:500}
+#studio .spine:is(:hover,:focus-visible){translate:-5% -4%;filter:none;box-shadow:2px 3px 4px #14091c80}
+@media(max-height:530px){
+ .floatTag{font-size:10px;gap:3px;padding:2px 4px;border-radius:4px}
+ .floatTag svg{width:13px;height:13px}
+ .floatTag:before{height:30px}
+
+ #roomLibrary .floatTag{bottom:5%}
+}
+
+@container (height < 470px){
+ #roomAbout .floatTag{bottom:-10%;padding-block:1px}
+ #roomAbout .floatTag svg{height:12px}
+}
+@container (width < 610px){
+ #roomAbout .floatTag{right:19%}
+ #memoLink .floatTag{left:4%}
+ #roomMusic .floatTag{left:47%}
+ .floatTag{padding-inline:3px;gap:2px}
+}
+

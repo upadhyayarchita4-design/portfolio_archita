@@ -1,0 +1,112 @@
+﻿body main section.small:is([data-id="12"],[data-id="14"],[data-id="17"]){width:min(750px,83vw);height:min(740px,95%)}
+body main section article.personal{display:block;overflow:auto;padding:20px;line-height:1.45;overscroll-behavior:contain}
+.personal h2{font:700 clamp(22px,4.8cqw,36px)/1.18 Georgia,serif;letter-spacing:-.045em;margin-bottom:17px}
+body main section article.personal button{margin:0;box-shadow:none;transition:transform .2s;font:600 14px 'Segoe UI',sans-serif}
+body main section article.personal button:hover{transform:translateY(-2px)}
+body main section article.stacks{background:url(grain.svg),linear-gradient(135deg,#f8ead8,#fbefea 65%,#eee2fb);color:#322344}
+body .stacks h2{font:700 clamp(21px,5cqw,32px) 'Segoe Print','Comic Sans MS',cursive;margin:0 0 12px}
+.searchBooks:not([hidden]){display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.stacks :is(input,select,textarea){min-width:0;max-width:100%;padding:10px;border:1px solid #765b7a;border-radius:6px;color:#372841;background:#fffaf2;font:15px 'Segoe UI',sans-serif}
+.searchBooks input{flex:auto}
+.catalogue h3{letter-spacing:.08em;font:700 12px 'Segoe UI',sans-serif;text-transform:uppercase;margin:22px 0 6px}
+.wood{display:grid;grid-template-columns:repeat(auto-fill,minmax(117px,1fr));gap:24px 13px;padding:9px 6px 24px;position:relative;background:linear-gradient(#dfc2a54d,#f5e6da)}
+body main section article.personal .wood button{border:0;background:transparent;padding:0;position:relative}
+.wood button:after{content:'';position:absolute;left:-7px;right:-7px;bottom:-12px;height:12px;background:linear-gradient(#ba9285 0 20%,#76534b 26%,#a07d70 92%,#614039);box-shadow:0 6px 9px #3d1b3255}
+.binding{display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;color:#fff5d6;position:relative;aspect-ratio:.7;height:100%;width:100%;padding:12% 8%;background:url(grain.svg),linear-gradient(95deg,#0008,transparent 5%,#fff2 7%,#0002 8%,transparent 13%),var(--dye);box-shadow:3px 1px #e6cfac,4px 2px #47343c,6px 4px 9px #230e2238;transition:transform .3s;transform-origin:center bottom}
+.binding:before{content:'';position:absolute;inset:4% 4% 4% 8%;border:1px solid #fce5b777}
+.binding b{font:italic bold clamp(15px,2.7cqw,21px)/1.03 Georgia;letter-spacing:-.03em;overflow-wrap:anywhere}
+.binding small{font:11px Georgia}
+.binding svg{width:22px}
+.wood button:hover .binding,.wood button:focus-visible .binding{transform:translateY(-7px) scale(1.045) rotate(-2deg)}
+.spreadInfo{display:grid;grid-template-columns:34% 1fr;gap:6%;margin:25px auto;align-items:center}
+.spreadInfo .binding{height:auto;animation:pullBook .52s both}
+.spreadInfo h3{font:italic 700 clamp(25px,5cqw,40px)/1 Georgia;letter-spacing:-.04em;margin:12px 0}
+.spreadInfo p{font:17px/1.55 Georgia}
+.stacks details{padding:15px;background:#ffffff66;border-top:1px solid #a38676}
+.stacks summary{cursor:pointer}
+.stacks textarea{display:block;width:100%;margin-top:10px}
+@keyframes pullBook{from{opacity:.3;transform:perspective(500px) rotateY(65deg) scale(.68) translateY(40px)}}
+body main section article.playlist{color:#342544;background:radial-gradient(ellipse at top left,#fff5f8,transparent 60%),linear-gradient(150deg,#e8dcff,#cfbdef)}
+.playlist .turntable{position:relative;display:grid;place-content:center;isolation:isolate;margin:18px auto 14px;width:min(85%,330px);aspect-ratio:2/1.07}
+.sleeve,.vinyl{position:absolute;height:100%;aspect-ratio:1;box-shadow:2px 5px 10px #23113840}
+.sleeve{left:4%;rotate:-5deg;color:white;background:linear-gradient(0deg,#17122bb0,transparent 63%),url(night.webp) center 23%/290%;filter:hue-rotate(var(--hue));display:flex;flex-direction:column;justify-content:flex-end;text-shadow:1px 1px 3px #120726;padding:5%;isolation:isolate}
+.sleeve small{font:9px monospace;margin-bottom:auto}
+.sleeve b{font:italic bold clamp(15px,3.3cqw,22px)/1.05 Georgia;overflow-wrap:anywhere;max-height:62%;overflow:hidden}
+.sleeve span{font-size:12px}
+.vinyl{right:3%;border-radius:50%;background:repeating-radial-gradient(transparent 0 2px,#ffffff13 3px),conic-gradient(#14121c,#524361,#15121d,#23182b,#534963,#16121c);display:grid;place-items:center}
+.vinyl i{border-radius:50%;background:#f3bcd8;color:#341e43;width:36%;aspect-ratio:1;display:grid;place-items:center;font-size:25px}
+.spinning .vinyl{animation:spin41 3.3s linear infinite}
+@keyframes spin41{to{transform:rotate(360deg)}}
+.transport,.mixRow{display:flex;align-items:center;justify-content:center;gap:12px;margin:12px 0}
+body main section article.playlist .transport button{border:1px solid #867794;background:#fff8ff;color:#372844;border-radius:24px;min-height:42px;padding:8px 14px}
+body main section article.playlist .transport button:nth-child(2){background:#352644;color:#fff;min-width:120px}
+.spotify{text-align:center}
+.spotify iframe{display:block;width:100%;border:0;border-radius:12px;margin-bottom:8px}
+body main section article.playlist .spotify a{font-size:14px;margin:0;display:inline-block;color:#392640;background:none;border:0;box-shadow:none;padding:4px}
+.mixRow{font-size:13px;flex-wrap:wrap}
+.mixRow label{flex:auto;cursor:pointer}
+.mixRow input[type=range]{display:block;width:100%}
+.playlist input{accent-color:#533677;cursor:pointer}
+.playlist .hint{display:block;font-size:12px}
+.pick{display:inline-block;cursor:pointer;margin:12px 0;font-size:14px;position:relative;overflow:hidden}
+.pick input{position:absolute;inset:0;opacity:0}
+.pick:focus-within{outline:2px solid #332045}
+.localDeck canvas,.localDeck input{width:100%;display:block}
+.localDeck output{font:12px monospace}
+body main section article.playlist .queue button{display:block;width:100%;text-align:left;background:#fff5ff55;color:#3c284c;border-radius:0;border:0;border-bottom:1px solid #bfa8d6;overflow-wrap:anywhere;min-height:42px}
+body main section article.playlist .queue button[aria-pressed=true]{background:#3b2b52;color:white}
+.arcade{background:linear-gradient(150deg,var(--paper),var(--lime))!important}
+.stats{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:700 15px Consolas,monospace}
+.arcade progress{margin:12px 0 16px;accent-color:var(--ink);animation:none}
+.arcadeBody{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-evenly;gap:16px}
+.court{position:relative;width:min(100%,370px);border:5px solid var(--ink);border-radius:10px;box-shadow:0 4px var(--pink)}
+.court canvas{width:100%;height:auto;display:block;touch-action:none}
+.court output:not(:empty){position:absolute;inset:43% 2% auto;background:var(--paper);color:var(--ink);text-align:center;padding:9px;font:bold 17px Consolas,monospace;pointer-events:none}
+.joystick{text-align:center}
+.joystick .pad{justify-content:center}
+body main section article.arcade button{min-height:44px}
+.pixel .court,.pixel .arcade button{border-radius:0}
+.pixel .arcade h2{font-family:monospace}
+.chrome .court{border-color:#998ada;box-shadow:0 0 0 4px white}
+.vapor .court{box-shadow:4px 4px #65e7ff,-4px -4px #f87cd5}
+.paper .arcade h2{font-family:var(--hand)}
+@container(max-width:460px){
+ .spreadInfo{display:block}.spreadInfo .binding{width:150px;margin:12px auto;padding:15px}
+ .wood{grid-template-columns:1fr 1fr}
+ .mixRow input[type=range]{max-width:99px}
+ .arcade .court{max-width:290px}.arcadeBody{gap:10px}
+ .stats{font-size:13px}
+}
+@media(max-height:530px){.court{max-width:215px}.arcade h2{font-size:18px}.arcadeBody{flex-wrap:nowrap}}
+
+
+.room footer #roomHome svg,.room footer #sound svg{color:#fff3ff!important}
+.room footer #pinned button svg{color:#eddfff}
+body .stacks .wood .binding b{font-size:clamp(13px,2.12cqw,16px);text-wrap:balance}
+body .stacks .wood .binding{padding-inline:8% 5%}
+.court output:not(:empty){inset:8% 4% auto;border-radius:6px}
+.joystick button+button{margin-left:5px!important}
+.joystick .pad button{margin-left:0!important}
+.arcade .stats span{padding:4px;border-bottom:2px solid var(--pink)}
+@media(max-height:530px){
+ body main section.small:is([data-id="12"],[data-id="14"],[data-id="17"]){height:100%}
+ body main section article.arcade{padding:5px 10px}
+ body main section article.arcade h2{display:none}
+ .arcade progress{margin:0;height:8px}
+ .court{max-width:min(45vw,52vh)}
+ .joystick .pad{margin:4px auto}
+ .room .joystick button{padding:5px!important}
+}
+@media(max-width:700px){
+ #studio .wallList label{height:2.3cqh}
+ .room #zones button{min-height:43px}
+}
+
+
+.court output.levelNotice:not(:empty){top:-38px;left:24%;right:24%;padding:4px;background:var(--ink);color:var(--paper);font-size:13px}
+body main section article.personal :is(button:focus-visible,input:focus-visible,select:focus-visible){outline:3px solid #773c81;outline-offset:2px}
+body main section .stacks .wood button:hover{background:transparent}
+.spotify iframe{background:#302844}
+.room footer #tasks button svg,.room .bar svg{color:#593d76}
+@media(max-width:700px){.room #pinned{scrollbar-width:none}}
+
